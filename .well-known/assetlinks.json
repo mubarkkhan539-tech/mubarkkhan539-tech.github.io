@@ -3,7 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.mtzyrox.game",
-        "sha256_cert_fingerprints": ["6B:67:60:CF:38:B9:6E:84:8F:DB:E5:35:4C:A6:D3:2E:CB:92:CC:8F:47:82:AC:F3:FC:39:1D:45:FB:AE:C8:19"]
+        "sha256_cert_fingerprints": ["29:CC:41:4A:4C:07:90:E5:6A:8B:24:75:1A:8E:77:8F:63:2B:C6:EF:9D:F4:08:70:12:9E:B0:90:65:2A:7B:EB"]
       }
     }]
-
